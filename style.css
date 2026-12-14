@@ -1,0 +1,95 @@
+body {
+  background-color: pink;
+  font-family: monospace;
+}
+
+h1 {
+  color: purple;
+  text-decoration:underline;
+  text-align: center;
+  font-size: 42px;
+}
+p {
+  color:darkred;
+}
+.hello {
+  border: 2px dotted red;
+  width: 52%;
+}
+.one {
+  border: 2px dotted red;
+  width: 46%;
+}
+ul {
+  color: darkblue;
+}
+.image-container {
+  text-align:center;
+}
+.box {
+  height: 20px;
+  margin: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.col1 {
+  background-color: #F2BFE0;
+}
+.col2 {
+  background-color: #F5D5EA;
+}
+.col3 {
+  background-color: #F7EDF4;
+}
+.col4 {
+  background-color: #EDF7F0;
+}
+.col5 {
+  background-color:#D5F5E0;
+}
+.col6 {
+  background-color: #BFF2D1;
+}
+.other-content {
+  width: 161px;
+  height: 20px;
+  border: 2px dashed blue;
+  margin: 10px 275px 10px 275px;
+}
+
+.nav {
+  text-align: center;
+}
+h2 {
+  color: purple;
+}
+.my-work {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.work-card {
+  background-color: white;
+  border: 2px dotted red;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px 10px;
+}
+.work-card iframe {
+  border: 1px solid black;
+  border-radius: 10px;
+}
+figure {
+  margin: 20px 0;
+}
+figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid black;
+}
+figcaption {
+  color: darkblue;
+  margin-top: 5px;
+}
+.credit {
+  font-size: 12px;
+}
